@@ -13,10 +13,10 @@
     "test": "node --test test/catalog.test.js test/markdown.test.js test/state.test.js test/window-state.test.js test/run.test.js test/highlight.test.js test/check.test.js test/shadow.test.js test/markdown-check.test.js test/practice.test.js"
   },
   "dependencies": {
-    "highlight.js": "^11.10.0",
-    "markdown-it": "^15.0.3"
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.1.1"
   },
   "devDependencies": {
-    "electron": "45.6.1"
+    "electron": "45.8.2"
   }
 }
